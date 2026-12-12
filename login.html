@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IK Taxi | Login</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="js/auth.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo"
+            ><img
+              src="foto/IK Taxi Speedline Logo (123).png"
+              alt="IK Taxi Logo"
+              height="auto"
+              width="180"
+          /></a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="booking.html">Book a Taxi</a>
+                <a href="login.html">Login</a>
+                <a href="register.html" class="nav-button">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="auth-container">
+
+            <div class="auth-card">
+
+                <p class="section-small">WELCOME BACK</p>
+
+                <h1>Login to Your Account</h1>
+
+                <p>Enter your details to continue.</p>
+
+                <form id="login-form" action="#" method="get" novalidate>
+
+                    <label for="login-email">Email Address</label>
+
+                    <input type="email" id="login-email"
+                        name="email" placeholder="Enter your email" required>
+                    <p id="error-login-email" class="error-msg"></p>
+
+                    <label for="login-password">Password</label>
+
+                    <input type="password" id="login-password"
+                        name="password" placeholder="Enter your password" required>
+                    <p id="error-login-password" class="error-msg"></p>
+
+                    <button type="submit" class="button-primary">
+                        Login
+                    </button>
+
+                    <p id="login-success" class="success-msg"></p>
+
+                </form>
+
+                <p class="auth-bottom">
+                    Don't have an account?
+                    <a href="register.html">Register here</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>IK TAXI</h3>
+  
+            <p>
+              Your journey, our priority. Reliable transportation for every
+              destination.
+            </p>
+          </div>
+  
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+  
+            <a href="index.html">Home</a>
+            <a href="vehicles.html">Our Vehicles</a>
+            <a href="booking.html">Book a Taxi</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </div>
+  
+          <div class="footer-section">
+            <h3>Project Information</h3>
+  
+            <p>Project: IK Taxi Web Application</p>
+  
+            <p>Developed by:</p>
+  
+            <strong>Erald Veliqi</strong><br>
+            <strong>Driad Muhaxheri</strong>
+  
+            <p>Launch Date: To Be Announced</p>
+          </div>
+        </div>
+  
+        <div class="footer-bottom">
+          <p>&copy; 2026 IK Taxi. All Rights Reserved.</p>
+        </div>
+      </footer>
+
+</body>
+</html>
