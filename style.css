@@ -180,6 +180,97 @@ img {
     font-size: 15px;
 }
 
+/* ---------- VEHICLES SLIDER ---------- */
+.vehicle-slider {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 50px auto;
+}
+
+.slider-title {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.slider-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.slider-controls button {
+    border: none;
+    font-size: 1rem;
+}
+
+.pikat {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.pika {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #2A2444;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.pika.aktive {
+    background-color: #947BFF;
+    transform: scale(1.2);
+}
+
+.vehicle-card {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    border: 1px solid #947BFF;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #101426;
+}
+
+.vehicle-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 1;
+}
+
+.vehicle-info {
+    position: absolute;
+    top: 50%;
+    left: 40px;
+    transform: translateY(-50%);
+    max-width: 450px;
+    z-index: 1;
+    padding: 18px 22px;
+    border-radius: 12px;
+    background-color: rgba(8, 11, 24, 0.72);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.vehicle-info h2,
+.vehicle-info h3 {
+    color: #A78BFA;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.vehicle-info p {
+    color: #FFFFFF;
+    margin-bottom: 6px;
+}
+
 .footer {
     background-color: #101426;
     padding: 50px 7% 20px;
