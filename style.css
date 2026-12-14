@@ -40,6 +40,55 @@ img {
     letter-spacing: 1px;
 }
 
+.page-heading {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.navbar {
+    background-color: #0B0D14;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #252C48;
+}
+
+.logo {
+    color: #A78BFA;
+    font-size: 28px;
+    font-weight: bold;
+    padding-top: 12px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #D6D7E5;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #A78BFA;
+}
+
+.nav-button {
+    background-color: #7653E8;
+    padding: 11px 23px;
+    border-radius: 8px;
+    color: #FFFFFF;
+}
+
+.nav-button:hover {
+    background-color: #8B70F5;
+    color: #FFFFFF;
+}
+
 .button-primary {
     display: inline-block;
     background-color: #7653E8;
@@ -66,49 +115,6 @@ img {
 
 .button-secondary:hover {
     background-color: #7653E8;
-}
-
-.navbar {
-    background-color: #0B0D14;
-    padding: 20px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #252C48;
-}
-
-.logo {
-    color: #A78BFA;
-    font-size: 28px;
-    font-weight: bold;
-    padding-top: 12px;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-.nav-links a {
-    color: #D6D7E5;
-    font-size: 15px;
-}
-
-.nav-links a:hover {
-    color: #A78BFA;
-}
-
-.nav-button {
-    background-color: #7653E8;
-    padding: 11px 23px;
-    border-radius: 8px;
-    color: #FFFFFF;
-}
-
-.nav-button:hover {
-    background-color: #8B70F5;
-    color: #FFFFFF;
 }
 
 .hero {
@@ -146,6 +152,17 @@ img {
     display: flex;
     gap: 15px;
     margin-top: 28px;
+}
+
+.about {
+    background-color: #080B18;
+    padding: 75px 7%;
+}
+
+.about p {
+    color: #B8BBD0;
+    margin-top: 18px;
+    font-size: 16px;
 }
 
 .services {
@@ -225,6 +242,21 @@ img {
     transform: scale(1.2);
 }
 
+.vehicle-promo {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.vehicle-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
 .vehicle-card {
     width: 100%;
     height: 350px;
@@ -271,6 +303,285 @@ img {
     margin-bottom: 6px;
 }
 
+.vehicle-text {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.vehicle-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.vehicle-text p {
+    color: #B8BBD0;
+}
+
+.fleet-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.fleet-detail-card {
+    background-color: #151C32;
+    padding: 30px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.fleet-detail-card h3 {
+    color: #A78BFA;
+    margin-bottom: 12px;
+}
+
+.fleet-detail-card p {
+    color: #B8BBD0;
+}
+
+@media (max-width: 768px) {
+    .fleet-details {
+        flex-direction: column;
+    }
+
+    .vehicle-text h2 {
+        font-size: 26px;
+    }
+
+    .vehicle-card {
+        height: 320px;
+    }
+
+    .vehicle-info {
+        left: 20px;
+        right: 20px;
+    }
+}
+
+/* ---------- BOOKING FORM ---------- */
+.booking-container {
+    width: 65%;
+    margin: 70px auto;
+    background-color: #101426;
+    padding: 40px;
+    border: 1px solid #252C48;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.booking-container h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.booking-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #E5E5F0;
+    font-size: 14px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 14px;
+    background-color: #151C32;
+    border: 1px solid #343B55;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    border-color: #947BFF;
+}
+
+.booking-form .error-msg {
+    color: #FF3B5C;
+    font-weight: 600;
+    font-size: 13px;
+    margin-top: -12px;
+    margin-bottom: 4px;
+    text-align: left;
+}
+
+.booking-form .success-msg {
+    color: #947BFF;
+    font-size: 14px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.form-row {
+    display: flex;
+    gap: 22px;
+}
+
+.form-row > div {
+    flex: 1;
+}
+
+/* ---------- AUTH FORMS (LOGIN & REGISTER) ---------- */
+.auth-container {
+    width: 100%;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.auth-card {
+    background-color: #101426;
+    width: 420px;
+    padding: 40px;
+    border: 1px solid #252C48;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.auth-card h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.auth-card p {
+    text-align: center;
+    color: #B8BBD0;
+    margin-bottom: 28px;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 8px;
+    color: #E5E5F0;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    background-color: #151C32;
+    border: 1px solid #343B55;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.auth-card input:focus {
+    border-color: #947BFF;
+}
+
+.auth-card .button-primary {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.auth-bottom {
+    text-align: center;
+    margin-top: 25px;
+    color: #B8BBD0;
+}
+
+.auth-bottom a {
+    color: #A78BFA;
+}
+
+.auth-bottom a:hover {
+    color: #FFFFFF;
+}
+
+.auth-card .error-msg {
+    color: #FF3B5C;
+    font-weight: 600;
+    font-size: 13px;
+    margin-top: -12px;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.auth-card .success-msg {
+    color: #947BFF;
+    font-size: 14px;
+    margin-top: 14px;
+    text-align: center;
+}
+
+/* ---------- RADIO & CHECKBOXES (CASH, CARD, TERMS) ---------- */
+.radio-option,
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.radio-option label,
+.checkbox-option label {
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+#cash,
+#card,
+#terms,
+#register-terms {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    margin-bottom: 0;
+    background-color: #1A162B;
+    border: 2px solid #947BFF;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#cash,
+#card {
+    border-radius: 50%;
+}
+
+#terms,
+#register-terms {
+    border-radius: 4px;
+}
+
+#cash:hover,
+#card:hover,
+#terms:hover,
+#register-terms:hover {
+    border-color: #A78BFA;
+}
+
+#cash:checked,
+#card:checked,
+#terms:checked,
+#register-terms:checked {
+    background-color: #947BFF;
+    border-color: #A78BFA;
+}
+
+#cash:checked + label,
+#card:checked + label,
+#terms:checked + label,
+#register-terms:checked + label {
+    color: #A78BFA;
+}
+
+/* ---------- FOOTER ---------- */
 .footer {
     background-color: #101426;
     padding: 50px 7% 20px;
@@ -320,6 +631,11 @@ img {
 }
 
 @media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
     .navbar {
         flex-direction: column;
         gap: 20px;
@@ -350,30 +666,27 @@ img {
         flex-wrap: wrap;
     }
 
-    .service-list {
+    .service-list,
+    .vehicle-list {
         flex-direction: column;
     }
 
-    .vehicle-text h2 {
-        font-size: 26px;
+    .booking-container {
+        width: 90%;
+        padding: 25px;
     }
 
-    .vehicle-card {
-        height: 320px;
-    }
-
-    .vehicle-info {
-        left: 20px;
-        right: 20px;
+    .form-row {
+        flex-direction: column;
+        gap: 0;
     }
 
     .section-heading {
         font-size: 27px;
     }
 
-    .footer-content {
-        flex-direction: column;
-        gap: 30px;
+    .page-heading {
+        font-size: 30px;
     }
 }
 
@@ -394,9 +707,19 @@ img {
         font-size: 30px;
     }
 
+    .auth-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .booking-container {
+        width: 95%;
+        padding: 20px;
+    }
+
     .button-primary,
     .button-secondary {
         padding: 11px 18px;
         font-size: 14px;
     }
-}
+} 

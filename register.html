@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IK Taxi | Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/register.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo"
+            ><img
+              src="foto/logo.png"
+              alt="IK Taxi Logo"
+              height="auto"
+              width="180"
+          /></a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="booking.html">Book a Taxi</a>
+                <a href="login.html">Login</a>
+                <a href="register.html" class="nav-button">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="auth-container">
+
+            <div class="auth-card">
+
+                <p class="section-small">JOIN IK TAXI</p>
+
+                <h1>Create Your Account</h1>
+
+                <p>Register to enjoy our taxi services.</p>
+
+                <form id="register-form" action="#" method="get" novalidate>
+
+                    <label for="register-name">Full Name</label>
+                    <input type="text" id="register-name"
+                        name="fullname" placeholder="Enter your full name" required>
+                    <p id="error-name" class="error-msg"></p>
+
+                    <label for="register-email">Email Address</label>
+                    <input type="email" id="register-email"
+                        name="email" placeholder="Enter your email" required>
+                    <p id="error-email" class="error-msg"></p>
+
+                    <label for="register-phone">Phone Number</label>
+                    <input type="tel" id="register-phone"
+                        name="phone" placeholder="e.g. 044123456 or +38344123456" required>
+                    <p id="error-phone" class="error-msg"></p>
+
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password"
+                        name="password" placeholder="Create a password" required>
+                    <p id="error-password" class="error-msg"></p>
+
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password"
+                        name="confirm-password" placeholder="Confirm your password" required>
+                    <p id="error-confirm" class="error-msg"></p>
+
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="register-terms"
+                            name="terms" required>
+                        <label for="register-terms">
+                            I agree to the terms and conditions.
+                        </label>
+                    </div>
+                    <p id="error-terms" class="error-msg"></p>
+
+                    <button type="submit" class="button-primary">
+                        Create Account
+                    </button>
+
+                    <p id="register-success" class="success-msg"></p>
+
+                </form>
+
+                <p class="auth-bottom">
+                    Already have an account?
+                    <a href="login.html">Login here</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>IK TAXI</h3>
+  
+            <p>
+              Your journey, our priority. Reliable transportation for every
+              destination.
+            </p>
+          </div>
+  
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+  
+            <a href="index.html">Home</a>
+            <a href="vehicles.html">Our Vehicles</a>
+            <a href="booking.html">Book a Taxi</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+          </div>
+  
+          <div class="footer-section">
+            <h3>Project Information</h3>
+  
+            <p>Project: IK Taxi Web Application</p>
+  
+            <p>Developed by:</p>
+  
+            <strong>Erald Veliqi</strong><br>
+            <strong>Driad Muhaxheri</strong>
+  
+            <p>Launch Date: To Be Announced</p>
+          </div>
+        </div>
+  
+        <div class="footer-bottom">
+          <p>&copy; 2026 IK Taxi. All Rights Reserved.</p>
+        </div>
+      </footer>
+
+</body>
+</html>
